@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "giky-catalog-review": {
+      "command": "node",
+      "args": ["${DROID_PLUGIN_ROOT}/launch.mjs"],
+      "env": {
+        "GIKY_REVIEW_ENTRY": "${GIKY_REVIEW_ENTRY}",
+        "GIKY_REVIEW_CURRENT": "${GIKY_REVIEW_CURRENT}",
+        "GIKY_REVIEW_PREVIOUS": "${GIKY_REVIEW_PREVIOUS}"
+      }
+    }
+  }
+}

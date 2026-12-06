@@ -1,0 +1,7 @@
+{
+  "name": "catalog-review",
+  "version": "0.1.0",
+  "description": "Read-only Giky API media price review",
+  "author": {"name": "Giky API", "url": "https://gikyapi.com/"},
+  "homepage": "https://gikyapi.com/"
+}

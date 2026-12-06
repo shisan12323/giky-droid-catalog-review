@@ -1,0 +1,13 @@
+{
+  "name": "giky-droid-catalog-review",
+  "description": "Review previously saved Giky API media pricing with a local read-only MCP server.",
+  "owner": {"name": "Giky API"},
+  "plugins": [
+    {
+      "name": "catalog-review",
+      "description": "Inspect one model or compare two saved pricing snapshots without an API key.",
+      "homepage": "https://gikyapi.com/",
+      "source": "./catalog-review"
+    }
+  ]
+}
